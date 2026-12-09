@@ -1,4 +1,4 @@
-ES06b - Client Echo TCP
+//ES06b - Client Echo TCP
 const net = require('node:net');
 const readline = require('node:readline');
 
